@@ -1,0 +1,423 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.example:wordgen-backend >---------------------
+[INFO] Building wordgen-backend 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.3.5:run (default-cli) > test-compile @ wordgen-backend >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ wordgen-backend ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ wordgen-backend ---
+[WARNING]  Parameter 'compilerVersion' (user property 'maven.compiler.compilerVersion') is deprecated: This parameter is no longer evaluated by the underlying compilers, instead the actual version of the javac binary is automatically retrieved.
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ wordgen-backend ---
+[INFO] skip non existing resourceDirectory C:\Users\maoyi\Desktop\project\backend\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ wordgen-backend ---
+[WARNING]  Parameter 'compilerVersion' (user property 'maven.compiler.compilerVersion') is deprecated: This parameter is no longer evaluated by the underlying compilers, instead the actual version of the javac binary is automatically retrieved.
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.3.5:run (default-cli) < test-compile @ wordgen-backend <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.3.5:run (default-cli) @ wordgen-backend ---
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.3.5/spring-boot-buildpack-platform-3.3.5.pom
+Progress (1): 1.9/3.2 kB
+Progress (1): 3.2 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.3.5/spring-boot-buildpack-platform-3.3.5.pom (3.2 kB at 3.3 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5/5.3.1/httpclient5-5.3.1.pom
+Progress (1): 6.0 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5/5.3.1/httpclient5-5.3.1.pom (6.0 kB at 20 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5-parent/5.3.1/httpclient5-parent-5.3.1.pom
+Progress (1): 1.9/17 kB
+Progress (1): 17 kB    
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5-parent/5.3.1/httpclient5-parent-5.3.1.pom (17 kB at 74 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5/5.2.4/httpcore5-5.2.4.pom
+Progress (1): 3.4/3.9 kB
+Progress (1): 3.9 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5/5.2.4/httpcore5-5.2.4.pom (3.9 kB at 43 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-parent/5.2.4/httpcore5-parent-5.2.4.pom
+Progress (1): 7.3/14 kB
+Progress (1): 11/14 kB 
+Progress (1): 14 kB   
+                   
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-parent/5.2.4/httpcore5-parent-5.2.4.pom (14 kB at 58 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.2.4/httpcore5-h2-5.2.4.pom
+Progress (1): 1.9/3.6 kB
+Progress (1): 3.6 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.2.4/httpcore5-h2-5.2.4.pom (3.6 kB at 29 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-core/6.0.23/spring-core-6.0.23.pom
+Progress (1): 2.0 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-core/6.0.23/spring-core-6.0.23.pom (2.0 kB at 9.3 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-jcl/6.0.23/spring-jcl-6.0.23.pom
+Progress (1): 1.8 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/spring-jcl/6.0.23/spring-jcl-6.0.23.pom (1.8 kB at 9.3 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.3.5/spring-boot-loader-tools-3.3.5.pom
+Progress (1): 2.2 kB
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.3.5/spring-boot-loader-tools-3.3.5.pom (2.2 kB at 26 kB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.3.5/spring-boot-buildpack-platform-3.3.5.jar
+Progress (1): 1.9/289 kB
+Progress (1): 18/289 kB 
+Progress (1): 35/289 kB
+Progress (1): 51/289 kB
+Progress (1): 67/289 kB
+Progress (1): 84/289 kB
+Progress (1): 100/289 kB
+Progress (1): 117/289 kB
+Progress (1): 133/289 kB
+Progress (1): 149/289 kB
+Progress (1): 166/289 kB
+Progress (1): 182/289 kB
+Progress (1): 198/289 kB
+Progress (1): 215/289 kB
+Progress (1): 231/289 kB
+Progress (1): 248/289 kB
+Progress (1): 264/289 kB
+Progress (1): 280/289 kB
+Progress (1): 289 kB    
+                    
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-buildpack-platform/3.3.5/spring-boot-buildpack-platform-3.3.5.jar (289 kB at 1.8 MB/s)
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5/5.3.1/httpclient5-5.3.1.jar
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5/5.2.4/httpcore5-5.2.4.jar
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.2.4/httpcore5-h2-5.2.4.jar
+Downloading from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.3.5/spring-boot-loader-tools-3.3.5.jar
+Progress (1): 4.8/862 kB
+Progress (1): 15/862 kB 
+Progress (1): 19/862 kB
+Progress (1): 34/862 kB
+Progress (1): 49/862 kB
+Progress (1): 53/862 kB
+Progress (1): 56/862 kB
+Progress (1): 68/862 kB
+Progress (1): 82/862 kB
+Progress (1): 94/862 kB
+Progress (1): 103/862 kB
+Progress (1): 116/862 kB
+Progress (1): 126/862 kB
+Progress (1): 136/862 kB
+Progress (1): 148/862 kB
+Progress (1): 160/862 kB
+Progress (1): 176/862 kB
+Progress (1): 183/862 kB
+Progress (1): 199/862 kB
+Progress (1): 211/862 kB
+Progress (1): 227/862 kB
+Progress (1): 230/862 kB
+Progress (1): 243/862 kB
+Progress (1): 253/862 kB
+Progress (1): 265/862 kB
+Progress (1): 276/862 kB
+Progress (1): 288/862 kB
+Progress (1): 300/862 kB
+Progress (1): 316/862 kB
+Progress (1): 323/862 kB
+Progress (1): 335/862 kB
+Progress (1): 341/862 kB
+Progress (1): 346/862 kB
+Progress (1): 363/862 kB
+Progress (1): 379/862 kB
+Progress (1): 396/862 kB
+Progress (1): 412/862 kB
+Progress (1): 428/862 kB
+Progress (1): 445/862 kB
+Progress (1): 461/862 kB
+Progress (1): 478/862 kB
+Progress (1): 494/862 kB
+Progress (1): 510/862 kB
+Progress (1): 527/862 kB
+Progress (1): 543/862 kB
+Progress (1): 559/862 kB
+Progress (1): 576/862 kB
+Progress (1): 592/862 kB
+Progress (1): 609/862 kB
+Progress (1): 625/862 kB
+Progress (1): 641/862 kB
+Progress (1): 658/862 kB
+Progress (1): 674/862 kB
+Progress (1): 691/862 kB
+Progress (1): 707/862 kB
+Progress (1): 723/862 kB
+Progress (1): 740/862 kB
+Progress (1): 756/862 kB
+Progress (2): 756/862 kB | 1.9/464 kB
+Progress (3): 756/862 kB | 1.9/464 kB | 4.9/855 kB
+Progress (3): 772/862 kB | 1.9/464 kB | 4.9/855 kB
+Progress (4): 772/862 kB | 1.9/464 kB | 4.9/855 kB | 4.8/237 kB
+Progress (4): 772/862 kB | 1.9/464 kB | 21/855 kB | 4.8/237 kB 
+Progress (4): 772/862 kB | 18/464 kB | 21/855 kB | 4.8/237 kB 
+Progress (4): 789/862 kB | 18/464 kB | 21/855 kB | 4.8/237 kB
+Progress (4): 789/862 kB | 18/464 kB | 38/855 kB | 4.8/237 kB
+Progress (4): 789/862 kB | 35/464 kB | 38/855 kB | 4.8/237 kB
+Progress (4): 789/862 kB | 35/464 kB | 38/855 kB | 21/237 kB 
+Progress (4): 805/862 kB | 35/464 kB | 38/855 kB | 21/237 kB
+Progress (4): 822/862 kB | 35/464 kB | 38/855 kB | 21/237 kB
+Progress (4): 822/862 kB | 35/464 kB | 38/855 kB | 38/237 kB
+Progress (4): 822/862 kB | 35/464 kB | 54/855 kB | 38/237 kB
+Progress (4): 838/862 kB | 35/464 kB | 54/855 kB | 38/237 kB
+Progress (4): 838/862 kB | 51/464 kB | 54/855 kB | 38/237 kB
+Progress (4): 854/862 kB | 51/464 kB | 54/855 kB | 38/237 kB
+Progress (4): 862 kB | 51/464 kB | 54/855 kB | 38/237 kB    
+Progress (4): 862 kB | 51/464 kB | 54/855 kB | 54/237 kB
+Progress (4): 862 kB | 51/464 kB | 70/855 kB | 54/237 kB
+Progress (4): 862 kB | 67/464 kB | 70/855 kB | 54/237 kB
+Progress (4): 862 kB | 67/464 kB | 70/855 kB | 70/237 kB
+Progress (4): 862 kB | 67/464 kB | 87/855 kB | 70/237 kB
+Progress (4): 862 kB | 84/464 kB | 87/855 kB | 70/237 kB
+Progress (4): 862 kB | 84/464 kB | 87/855 kB | 87/237 kB
+Progress (4): 862 kB | 100/464 kB | 87/855 kB | 87/237 kB
+Progress (4): 862 kB | 100/464 kB | 103/855 kB | 87/237 kB
+Progress (4): 862 kB | 100/464 kB | 120/855 kB | 87/237 kB
+Progress (4): 862 kB | 100/464 kB | 120/855 kB | 103/237 kB
+Progress (4): 862 kB | 100/464 kB | 123/855 kB | 103/237 kB
+Progress (4): 862 kB | 117/464 kB | 123/855 kB | 103/237 kB
+Progress (4): 862 kB | 117/464 kB | 136/855 kB | 103/237 kB
+Progress (4): 862 kB | 117/464 kB | 151/855 kB | 103/237 kB
+Progress (4): 862 kB | 133/464 kB | 151/855 kB | 103/237 kB
+Progress (4): 862 kB | 133/464 kB | 151/855 kB | 120/237 kB
+Progress (4): 862 kB | 133/464 kB | 167/855 kB | 120/237 kB
+Progress (4): 862 kB | 149/464 kB | 167/855 kB | 120/237 kB
+Progress (4): 862 kB | 149/464 kB | 176/855 kB | 120/237 kB
+Progress (4): 862 kB | 166/464 kB | 176/855 kB | 120/237 kB
+Progress (4): 862 kB | 166/464 kB | 184/855 kB | 120/237 kB
+Progress (4): 862 kB | 182/464 kB | 184/855 kB | 120/237 kB
+Progress (4): 862 kB | 182/464 kB | 184/855 kB | 136/237 kB
+Progress (4): 862 kB | 182/464 kB | 199/855 kB | 136/237 kB
+Progress (4): 862 kB | 182/464 kB | 202/855 kB | 136/237 kB
+Progress (4): 862 kB | 198/464 kB | 202/855 kB | 136/237 kB
+Progress (4): 862 kB | 198/464 kB | 214/855 kB | 136/237 kB
+Progress (4): 862 kB | 198/464 kB | 215/855 kB | 136/237 kB
+Progress (4): 862 kB | 198/464 kB | 215/855 kB | 152/237 kB
+Progress (4): 862 kB | 215/464 kB | 215/855 kB | 152/237 kB
+Progress (4): 862 kB | 215/464 kB | 215/855 kB | 169/237 kB
+Progress (4): 862 kB | 215/464 kB | 231/855 kB | 169/237 kB
+Progress (4): 862 kB | 215/464 kB | 231/855 kB | 185/237 kB
+Progress (4): 862 kB | 215/464 kB | 231/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 231/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 248/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 264/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 268/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 271/855 kB | 201/237 kB
+Progress (4): 862 kB | 231/464 kB | 271/855 kB | 218/237 kB
+Progress (4): 862 kB | 248/464 kB | 271/855 kB | 218/237 kB
+Progress (4): 862 kB | 248/464 kB | 279/855 kB | 218/237 kB
+Progress (4): 862 kB | 264/464 kB | 279/855 kB | 218/237 kB
+Progress (4): 862 kB | 264/464 kB | 288/855 kB | 218/237 kB
+Progress (4): 862 kB | 264/464 kB | 291/855 kB | 218/237 kB
+Progress (4): 862 kB | 264/464 kB | 291/855 kB | 234/237 kB
+Progress (4): 862 kB | 280/464 kB | 291/855 kB | 234/237 kB
+Progress (4): 862 kB | 280/464 kB | 303/855 kB | 234/237 kB
+Progress (4): 862 kB | 280/464 kB | 303/855 kB | 237 kB    
+Progress (4): 862 kB | 280/464 kB | 307/855 kB | 237 kB
+Progress (4): 862 kB | 297/464 kB | 307/855 kB | 237 kB
+Progress (4): 862 kB | 297/464 kB | 319/855 kB | 237 kB
+Progress (4): 862 kB | 313/464 kB | 319/855 kB | 237 kB
+Progress (4): 862 kB | 313/464 kB | 330/855 kB | 237 kB
+Progress (4): 862 kB | 330/464 kB | 330/855 kB | 237 kB
+Progress (4): 862 kB | 330/464 kB | 335/855 kB | 237 kB
+Progress (4): 862 kB | 346/464 kB | 335/855 kB | 237 kB
+Progress (4): 862 kB | 346/464 kB | 344/855 kB | 237 kB
+Progress (4): 862 kB | 346/464 kB | 352/855 kB | 237 kB
+Progress (4): 862 kB | 362/464 kB | 352/855 kB | 237 kB
+Progress (4): 862 kB | 362/464 kB | 360/855 kB | 237 kB
+Progress (4): 862 kB | 362/464 kB | 367/855 kB | 237 kB
+Progress (4): 862 kB | 379/464 kB | 367/855 kB | 237 kB
+Progress (4): 862 kB | 379/464 kB | 379/855 kB | 237 kB
+Progress (4): 862 kB | 395/464 kB | 379/855 kB | 237 kB
+Progress (4): 862 kB | 395/464 kB | 390/855 kB | 237 kB
+Progress (4): 862 kB | 411/464 kB | 390/855 kB | 237 kB
+Progress (4): 862 kB | 428/464 kB | 390/855 kB | 237 kB
+Progress (4): 862 kB | 444/464 kB | 390/855 kB | 237 kB
+Progress (4): 862 kB | 461/464 kB | 390/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 390/855 kB | 237 kB    
+Progress (4): 862 kB | 464 kB | 402/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 409/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 415/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 425/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 437/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 444/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 450/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 460/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 472/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 478/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 484/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 495/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 507/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 519/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 530/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 535/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 552/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 563/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 580/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 596/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 612/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 629/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 645/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 650/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 663/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 665/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 672/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 684/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 695/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 707/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 723/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 729/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 745/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 762/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 778/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 795/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 811/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 827/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 844/855 kB | 237 kB
+Progress (4): 862 kB | 464 kB | 855 kB | 237 kB    
+                                               
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5-h2/5.2.4/httpcore5-h2-5.2.4.jar (237 kB at 1.2 MB/s)
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/springframework/boot/spring-boot-loader-tools/3.3.5/spring-boot-loader-tools-3.3.5.jar (464 kB at 2.2 MB/s)
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/core5/httpcore5/5.2.4/httpcore5-5.2.4.jar (855 kB at 3.9 MB/s)
+Downloaded from aliyunmaven: https://maven.aliyun.com/repository/public/org/apache/httpcomponents/client5/httpclient5/5.3.1/httpclient5-5.3.1.jar (862 kB at 2.8 MB/s)
+[INFO] Attaching agents: []
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.5)
+
+2026-12-03T11:41:23.579+08:00  INFO 28532 --- [wordgen-backend] [           main] com.example.wordgen.WordGenApplication   : Starting WordGenApplication using Java 21.0.7 with PID 28532 (C:\Users\maoyi\Desktop\project\backend\target\classes started by maoyi in C:\Users\maoyi\Desktop\project\backend)
+2026-12-03T11:41:23.593+08:00 DEBUG 28532 --- [wordgen-backend] [           main] com.example.wordgen.WordGenApplication   : Running with Spring Boot v3.3.5, Spring v6.1.14
+2026-12-03T11:41:23.594+08:00  INFO 28532 --- [wordgen-backend] [           main] com.example.wordgen.WordGenApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T11:41:32.915+08:00  INFO 28532 --- [wordgen-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-12-03T11:41:33.038+08:00  INFO 28532 --- [wordgen-backend] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-03T11:41:33.038+08:00  INFO 28532 --- [wordgen-backend] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-12-03T11:41:34.059+08:00  INFO 28532 --- [wordgen-backend] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-03T11:41:34.060+08:00  INFO 28532 --- [wordgen-backend] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 10067 ms
+Standard Commons Logging discovery in action with spring-jcl: please remove commons-logging.jar from classpath in order to avoid potential conflicts
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.7 
+2026-12-03T11:41:35.291+08:00  INFO 28532 --- [wordgen-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-03T11:41:36.403+08:00  INFO 28532 --- [wordgen-backend] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3a8cea24
+2026-12-03T11:41:36.413+08:00  INFO 28532 --- [wordgen-backend] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-03T11:41:39.145+08:00  INFO 28532 --- [wordgen-backend] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T11:41:39.154+08:00  INFO 28532 --- [wordgen-backend] [           main] com.example.wordgen.WordGenApplication   : Started WordGenApplication in 19.064 seconds (process running for 23.134)
+2026-12-03T11:41:39.173+08:00  INFO 28532 --- [wordgen-backend] [           main] c.e.wordgen.util.TemplateInitializer     : 创建模板目录: C:\Users\maoyi\Desktop\project\backend\data\templates
+2026-12-03T11:41:41.185+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-03T11:41:41.185+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-03T11:41:41.186+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-03T11:41:42.155+08:00  INFO 28532 --- [wordgen-backend] [           main] c.e.wordgen.util.TemplateInitializer     : 生成默认 Word 模板: C:\Users\maoyi\Desktop\project\backend\data\templates\default.docx
+2026-12-03T11:42:03.125+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.insert       : ==>  Preparing: INSERT INTO file_info ( file_name, title, applicant, department, apply_date, content, remark, extra, create_time, update_time ) VALUES ( ?, ?, ?, ?, ?, ?, ?, ?, ?, ? )
+2026-12-03T11:42:03.163+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.insert       : ==> Parameters: 请假申请单(String), 年假申请(String), 张三(String), 研发部(String), 2026-12-03(LocalDate), 因家中有事，申请年假三天，望批准。(String), 紧急(String), {"手机号":"13800138000","地点":"北京"}(String), 2026-12-03T11:42:03.113259600(LocalDateTime), 2026-12-03T11:42:03.114849600(LocalDateTime)
+2026-12-03T11:42:03.312+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.insert       : <==    Updates: 1
+2026-12-03T11:42:04.505+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.m.F.selectList_mpCount             : ==>  Preparing: SELECT COUNT(*) AS total FROM file_info
+2026-12-03T11:42:04.505+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.m.F.selectList_mpCount             : ==> Parameters: 
+2026-12-03T11:42:04.590+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.m.F.selectList_mpCount             : <==      Total: 1
+2026-12-03T11:42:04.615+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.mapper.FileInfoMapper.selectList   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info ORDER BY id DESC LIMIT ?
+2026-12-03T11:42:04.616+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.mapper.FileInfoMapper.selectList   : ==> Parameters: 10(Long)
+2026-12-03T11:42:04.638+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-6] c.e.w.mapper.FileInfoMapper.selectList   : <==      Total: 1
+2026-12-03T11:42:04.661+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:42:04.661+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:42:04.662+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
+2026-12-03T11:42:05.093+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.resolver.TemplateResolver        : Resolve the document start...
+2026-12-03T11:42:05.259+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.resolver.TemplateResolver        : Resolve the document end, resolve and create 7 MetaTemplates.
+2026-12-03T11:42:05.259+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] com.deepoove.poi.render.DefaultRender    : Render template start...
+2026-12-03T11:42:05.291+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{title}}
+2026-12-03T11:42:05.291+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{fileName}}
+2026-12-03T11:42:05.291+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{applicant}}
+2026-12-03T11:42:05.291+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{department}}
+2026-12-03T11:42:05.291+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{applyDate}}
+2026-12-03T11:42:05.293+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{content}}
+2026-12-03T11:42:05.293+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.LogProcessor    : {{remark}}
+2026-12-03T11:42:05.315+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{title}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{fileName}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applicant}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{department}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applyDate}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{content}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.329+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{remark}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.331+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-5] com.deepoove.poi.render.DefaultRender    : Successfully Render template in 46 millis
+2026-12-03T11:42:05.353+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:42:05.354+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:42:05.356+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
+2026-12-03T11:42:05.406+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:42:05.406+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:42:05.408+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
+2026-12-03T11:42:05.426+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.resolver.TemplateResolver        : Resolve the document start...
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.resolver.TemplateResolver        : Resolve the document end, resolve and create 7 MetaTemplates.
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] com.deepoove.poi.render.DefaultRender    : Render template start...
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{title}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{fileName}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{applicant}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{department}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{applyDate}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{content}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.LogProcessor    : {{remark}}
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{title}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.430+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{fileName}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applicant}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{department}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applyDate}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{content}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{remark}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:42:05.431+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-4] com.deepoove.poi.render.DefaultRender    : Successfully Render template in 0 millis
+2026-12-03T11:42:05.448+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:42:05.449+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:42:05.449+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-4] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
+2026-12-03T11:46:27.019+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.m.F.selectList_mpCount             : ==>  Preparing: SELECT COUNT(*) AS total FROM file_info
+2026-12-03T11:46:27.020+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.m.F.selectList_mpCount             : ==> Parameters: 
+2026-12-03T11:46:27.021+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.m.F.selectList_mpCount             : <==      Total: 1
+2026-12-03T11:46:27.023+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.mapper.FileInfoMapper.selectList   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info ORDER BY id DESC LIMIT ?
+2026-12-03T11:46:27.023+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.mapper.FileInfoMapper.selectList   : ==> Parameters: 5(Long)
+2026-12-03T11:46:27.024+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-1] c.e.w.mapper.FileInfoMapper.selectList   : <==      Total: 1
+2026-12-03T11:46:48.804+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.m.F.selectList_mpCount             : ==>  Preparing: SELECT COUNT(*) AS total FROM file_info
+2026-12-03T11:46:48.804+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.m.F.selectList_mpCount             : ==> Parameters: 
+2026-12-03T11:46:48.806+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.m.F.selectList_mpCount             : <==      Total: 1
+2026-12-03T11:46:48.807+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.selectList   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info ORDER BY id DESC LIMIT ?
+2026-12-03T11:46:48.808+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.selectList   : ==> Parameters: 10(Long)
+2026-12-03T11:46:48.810+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-2] c.e.w.mapper.FileInfoMapper.selectList   : <==      Total: 1
+2026-12-03T11:46:58.179+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.m.F.selectList_mpCount             : ==>  Preparing: SELECT COUNT(*) AS total FROM file_info
+2026-12-03T11:46:58.180+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.m.F.selectList_mpCount             : ==> Parameters: 
+2026-12-03T11:46:58.183+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.m.F.selectList_mpCount             : <==      Total: 1
+2026-12-03T11:46:58.183+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectList   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info ORDER BY id DESC LIMIT ?
+2026-12-03T11:46:58.184+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectList   : ==> Parameters: 10(Long)
+2026-12-03T11:46:58.185+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-5] c.e.w.mapper.FileInfoMapper.selectList   : <==      Total: 1
+2026-12-03T11:49:15.386+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:49:15.387+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:49:15.388+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
+2026-12-03T11:49:15.410+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.resolver.TemplateResolver        : Resolve the document start...
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.resolver.TemplateResolver        : Resolve the document end, resolve and create 7 MetaTemplates.
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] com.deepoove.poi.render.DefaultRender    : Render template start...
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{title}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{fileName}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{applicant}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{department}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{applyDate}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{content}}
+2026-12-03T11:49:15.417+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.LogProcessor    : {{remark}}
+2026-12-03T11:49:15.418+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{title}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.418+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{fileName}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.418+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applicant}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.418+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{department}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.418+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{applyDate}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.419+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{content}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.419+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] c.d.poi.render.processor.DelegatePolicy  : Start render Template {{remark}}, Sign:, policy:TextRenderPolicy
+2026-12-03T11:49:15.419+08:00  INFO 28532 --- [wordgen-backend] [nio-8080-exec-7] com.deepoove.poi.render.DefaultRender    : Successfully Render template in 1 millis
+2026-12-03T11:49:15.442+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : ==>  Preparing: SELECT id,file_name,title,applicant,department,apply_date,content,remark,extra,create_time,update_time FROM file_info WHERE id=?
+2026-12-03T11:49:15.442+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : ==> Parameters: 1(Long)
+2026-12-03T11:49:15.443+08:00 DEBUG 28532 --- [wordgen-backend] [nio-8080-exec-7] c.e.w.mapper.FileInfoMapper.selectById   : <==      Total: 1
